@@ -1,0 +1,47 @@
+[
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/main.c.o -c /mnt/c/Users/30768/Desktop/homework/src/main.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/main.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/capture.c.o -c /mnt/c/Users/30768/Desktop/homework/src/capture.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/capture.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/chain.c.o -c /mnt/c/Users/30768/Desktop/homework/src/chain.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/chain.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/printeth.c.o -c /mnt/c/Users/30768/Desktop/homework/src/printeth.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/printeth.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/recordconn.c.o -c /mnt/c/Users/30768/Desktop/homework/src/recordconn.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/recordconn.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/ip.c.o -c /mnt/c/Users/30768/Desktop/homework/src/ip.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/ip.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/tcp.c.o -c /mnt/c/Users/30768/Desktop/homework/src/tcp.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/tcp.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/synflood.c.o -c /mnt/c/Users/30768/Desktop/homework/src/synflood.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/synflood.c"
+},
+{
+  "directory": "/mnt/c/Users/30768/Desktop/homework/build",
+  "command": "/usr/bin/cc -DLINUX_SYSTEM -DNETWORK_MONITOR_VERSION=\\\"1.0.0\\\" -DUNIX_SYSTEM -D_GNU_SOURCE -I/mnt/c/Users/30768/Desktop/homework/include -O3 -DNDEBUG -Wall -Wextra -Wpedantic -Wno-unused-parameter -fstack-protector-strong -O2 -DNDEBUG -std=gnu11 -o CMakeFiles/network_monitor.dir/src/udp.c.o -c /mnt/c/Users/30768/Desktop/homework/src/udp.c",
+  "file": "/mnt/c/Users/30768/Desktop/homework/src/udp.c"
+}
+]
